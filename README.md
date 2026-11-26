@@ -1,28 +1,35 @@
-<h1 align="center">Namaste 🙏  </h1>
+# Namaste, I'm Sai Vatsal 👋
 
+I'm an **Electronics and Communication Engineering student at KL University**. I learn by building projects, debugging what breaks, and improving the result.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=c" height="60" alt="c logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="60" alt="git logo" />
-</div>
+My interests span embedded systems, electronics, Python tools, games, and web applications. I've explored C++, Python, and Rust through practical projects, and I'm strengthening my programming and ECE fundamentals for engineering interviews.
 
-<div align="center">
-  <a href="https://www.instagram.com/sai.vatsal" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo" />
-  </a>
-  <a href="https://www.youtube.com/@grindoku" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/kl_2500040224" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="hackerrank logo" />
-  </a>
-  <a href="https://codeforces.com/profile/saivatsal.fx" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Codeforces&logo=codeforces&label=&color=1F8ACB&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="codeforces logo" />
-  </a>
-  <a href="https://leetcode.com/u/saivatsal/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LeetCode&logo=leetcode&label=&color=FFA116&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="leetcode logo" />
-  </a>
-</div>
+## Explore my work
+
+| Area | Repositories |
+| --- | --- |
+| Electronics and circuit simulation | [Analog electronics experiments](https://github.com/SaiVatsal/Analog-electronics-experiments) · [Multisim automation with MCP](https://github.com/SaiVatsal/MCP-server-for-Ni-Multisim) |
+| Embedded systems | [ESP32 experiments](https://github.com/SaiVatsal/ESP-32-Ai-Micro-Controller-) · [STM32 F401RE experiments](https://github.com/SaiVatsal/STM-32-F401RE-Board-Experiments) |
+| Python and application development | [April Browser](https://github.com/SaiVatsal/The-Messi-Stuf) · [To-do application](https://github.com/SaiVatsal/To-Do-application-) |
+| Defensive security research | [CampusShield AI](https://github.com/SaiVatsal/campusshield) |
+| Problem solving | [LeetCode solutions](https://github.com/SaiVatsal/Leet-Code-Solutions) |
+
+These repositories include coursework, prototypes, experiments, and projects at different stages of development. Each project's README describes its setup and scope.
+
+## How I work
+
+- Build a small working version, test it, and improve it.
+- Review code locally in VS Code before pushing changes to GitHub.
+- Use Git to track changes and learn from mistakes.
+- Practice explaining the design choices and fundamentals behind my projects.
+
+## Currently learning
+
+- C++ memory management, data structures, and problem solving.
+- Python testing and clear, maintainable code.
+- Rust ownership, borrowing, and error handling.
+- Digital electronics, analog circuits, microcontrollers, and communication fundamentals.
+
+## Find me
+
+[HackerRank](https://www.hackerrank.com/profile/kl_2500040224) · [Codeforces](https://codeforces.com/profile/saivatsal.fx) · [LeetCode](https://leetcode.com/u/saivatsal/) · [YouTube](https://www.youtube.com/@grindoku) · [Instagram](https://www.instagram.com/sai.vatsal)
